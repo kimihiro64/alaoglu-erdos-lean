@@ -10,6 +10,11 @@ The statement is from the Formal Conjectures Authors at
 9097e2f90e66d2f6244209cb1c07f7120d17ec53. The reduction includes contributions
 from the Left to Solve R1 and R1.H2 files as cited in the source.
 
+The prime-ratio argument includes the prime-power optimization work of Sky
+(ChironTheCentaur) as ported by senamakel. It uses the two-sided predicates
+of the Formal Conjectures Authors. The original notices and source links
+are retained in AlaogluRatios.lean.
+
 Upstream notice for the selected Left to Solve contributions follows.
 
 Left to Solve (https://lefttosolve.com)

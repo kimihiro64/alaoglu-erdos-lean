@@ -1,0 +1,19 @@
+{
+  "file": "AlaogluRatios.lean",
+  "sha256": "b3eb8b7aab0a0ea78f9ed4d1d402baa2309c2d8ea9a7fe790d3abb4ba98e311f",
+  "lean": "4.34.1",
+  "compiler": "5045d0056413266e57c625dcd7c365b10e377c52",
+  "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "formal_conjectures_source": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "ratio_reduction_revision": "b24b1e3150dbd7201897873dc3cf3de137f69b96",
+  "local_lean_exit": 0,
+  "reports": [
+    "'RationalLogarithms.independent_triple' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'RationalLogarithms.independent_quadruple' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'RationalLogarithms.dependent_triple' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]",
+    "'OMA.R_ColossallyAbundantNumber_alaoglu_erdos_colossally_abundant_prime_ratio_conjecture_R2.distinctGains' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]",
+    "'verified_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]"
+  ]
+}

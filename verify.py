@@ -11,6 +11,11 @@ NAMES = ['RationalLogarithms.independent_triple', 'RationalLogarithms.independen
          'RationalLogarithms.dependent_triple', PROBLEM]
 HASHES = {"OMAReductions/R_ColossallyAbundantNumber_alaoglu_erdos_prime_powers_rational_conjecture_R2.lean":"23713dd8b02e8f5fed3ba8063d3bef01748573c30cb7c337ad1379f229f13ee2","reductions/ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R2.lean":"c26bf6bdf79949ca942b9954b7420f51c408c4a020b894720e4d5cc2ab971b0e","proofs/ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R2.H1.lean":"bd98cecb67e6ec558be1cab017f047932a679748be10053bb10f25de8413bc88","proofs/ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture.R2.H2.lean":"9e0a9e7799681f39667c78c1c623eb879982b3cdf1d0988f915be794d005581c","AlaogluLogs.lean":"c10ada17d6904ded22bde651681783de9e8c70c28b5883ee7bf03fa67e7d25e4"}
 
+HASHES['AlaogluRatios.lean'] = 'b3eb8b7aab0a0ea78f9ed4d1d402baa2309c2d8ea9a7fe790d3abb4ba98e311f'
+RATIO_NAMES = NAMES + ['OMA.R_ColossallyAbundantNumber_alaoglu_erdos_colossally_abundant_prime_ratio_conjecture_R2.distinctGains',
+                       'verified_arithmetic',
+                       'ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture']
+
 def require(ok, message):
     if not ok:
         raise RuntimeError(str(message))
@@ -43,6 +48,7 @@ def main():
     ap.add_argument('--mathlib', required=True, type=Path)
     ap.add_argument('--workers', type=int, default=2)
     ap.add_argument('--inspect', action='store_true')
+    ap.add_argument('--with-ratios', action='store_true', help='also check the two-sided prime-ratio theorem')
     ap.add_argument('--reuse', type=Path, help='use a trusted prebuilt OAI cache instead of building')
     a = ap.parse_args()
     require(1 <= a.workers <= 8, 'workers must be 1 through 8')
@@ -120,6 +126,10 @@ def main():
         print(key, audit(log.read_text('utf8'), ['OMA.solution']), flush=True)
     log = lean('combined','--json','-R',HERE,HERE/'AlaogluLogs.lean')
     print(audit(log.read_text('utf8'),NAMES),flush=True)
+
+    if a.with_ratios:
+        full = lean('ratios','--json','-R',HERE,HERE/'AlaogluRatios.lean')
+        print(audit(full.read_text('utf8'),RATIO_NAMES),flush=True)
 
 if __name__ == '__main__':
     main()

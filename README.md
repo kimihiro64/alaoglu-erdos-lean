@@ -1,6 +1,6 @@
-# Rational prime powers via independent logarithms
+# Rational prime powers and prime ratios via independent logarithms
 
-This source bundle supplies both independent cases of the [Left to Solve reduction at revision 10a58d1](https://github.com/lefttosolve2/open-math-agents/pull/291338/files/10a58d1faf153da5052cbc9d4f36d77d69e34b32). The copy in `reductions/` has Git blob `bd4616ed1469d1c7a2ff1fe21bd353f4b47a0909`. The file in `OMAReductions/` keeps all three definitions and the reduction argument and expands the final target over Mathlib for standalone replay.
+This source bundle supplies both independent cases of the [Left to Solve reduction at revision 10a58d1](https://github.com/lefttosolve2/open-math-agents/commit/10a58d1faf153da5052cbc9d4f36d77d69e34b32). The copy in `reductions/` has Git blob `bd4616ed1469d1c7a2ff1fe21bd353f4b47a0909`. The file in `OMAReductions/` keeps all three definitions and the reduction argument and expands the final target over Mathlib for standalone replay.
 
 * `proofs/` holds two independent files. Each proves its assigned predicate as `OMA.solution`. Compile them separately.
 * `AlaogluLogs.lean` combines both results, the dependent case and the original all-real-exponent theorem. The three case proofs and final theorem each have an axiom report.
@@ -10,6 +10,10 @@ This source bundle supplies both independent cases of the [Left to Solve reducti
 ## Argument
 
 Take a rational basis of the span of complex logarithms of algebraic numbers. OpenAI's logarithm-independence result makes this family algebraically independent. A homogeneous product identity among linear forms in this family is a polynomial identity. It therefore survives a rational linear projection. In an identity $ad=bc$, project along the line spanned by $a$. One of $b,c$ must lie on that line. Clearing denominators contradicts the prescribed integer linear independence, with $b=c$ in the triple case.
+
+## Consecutive colossally abundant numbers
+
+[AlaogluRatios.lean](AlaogluRatios.lean) proves both original theorems in a single Lean file using the same vendored modules. It includes the two-sided predicates from the pinned Formal Conjectures source, the explicit-gain reduction of [PR #291508](https://github.com/lefttosolve2/open-math-agents/pull/291508), the full arithmetic proof and the proof that two distinct primes cannot tie. Supply `--with-ratios` for the additional replay. [Local checks](ratio-checks.json) include all seven axiom reports.
 
 ## Replay
 

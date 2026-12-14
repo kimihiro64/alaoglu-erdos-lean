@@ -1,0 +1,5 @@
+import PrimeCore
+
+#check ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture
+#print axioms OAI.NumberTheory.Transcendence.Exponential.four_exponentials_conjecture
+#print axioms ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture

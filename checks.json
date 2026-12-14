@@ -1,0 +1,59 @@
+{
+  "compiler": "5045d0056413266e57c625dcd7c365b10e377c52",
+  "lean": "4.34.1",
+  "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "sources_sha256": "c7debbbadfb7b25ef08c3b2663bd3fa3b983d78751f68d9292db62c71ac05ff3",
+  "exit_code": 0,
+  "exit_codes": {
+    "Bridge": 0,
+    "CAFormula": 0,
+    "Crossing": 0,
+    "Gain": 0,
+    "RatioBridge": 0,
+    "CoreProof": 0,
+    "PrimeCore": 0,
+    "CoreAudit": 0,
+    "RatioFinal": 0,
+    "RatioAudit": 0
+  },
+  "upstream_modules": 682,
+  "upstream_reused_with_matching_receipts": 298,
+  "upstream_compiled_in_focused_run": 384,
+  "checked_with": "Local Lean compiler and #print axioms. No hosted checker verdict.",
+  "reports": {
+    "CoreAudit": "ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture (p q : ℕ) (x : ℝ) (hp : Nat.Prime p)\n  (hq : Nat.Prime q) (hpq : p ≠ q) (hr₁ : ∃ r₁, ↑p ^ x = ↑r₁) (hr₂ : ∃ r₂, ↑q ^ x = ↑r₂) : ∃ k, x = ↑k\n'OAI.NumberTheory.Transcendence.Exponential.four_exponentials_conjecture' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+    "RatioAudit": "'ColossallyAbundantNumber.shared_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ColossallyAbundantNumber.include_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ColossallyAbundantNumber.ratio_of_rational' depends on axioms: [propext, Classical.choice, Quot.sound]\nColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture (m n : ℕ)\n  (h : ColossallyAbundantNumber.AreConsecutiveColossallyAbundant m n) : ∃ p, Nat.Prime p ∧ n = p * m\n'ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+  },
+  "axioms": {
+    "OAI.NumberTheory.Transcendence.Exponential.four_exponentials_conjecture": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ColossallyAbundantNumber.shared_exponent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ColossallyAbundantNumber.include_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ColossallyAbundantNumber.ratio_of_rational": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}

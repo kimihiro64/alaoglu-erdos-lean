@@ -1,0 +1,7 @@
+import RatioFinal
+
+#print axioms ColossallyAbundantNumber.shared_exponent
+#print axioms ColossallyAbundantNumber.include_one
+#print axioms ColossallyAbundantNumber.ratio_of_rational
+#check ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture
+#print axioms ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture

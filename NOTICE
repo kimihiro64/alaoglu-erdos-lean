@@ -1,0 +1,39 @@
+Independent logarithm proofs for the Alaoglu-Erdos rational prime-powers conjecture
+
+The modules under vendor/lean/OAI are unmodified selections from openai/math
+at 0a7d702ba75db81ba09de7600adeefcd637588c1, licensed under Apache-2.0.
+The direct proofs include selected proof applications from the original
+modules identified above each block. They adapt the specialization and
+projection arguments from MixedTate/Four.lean to a homogeneous identity.
+
+The statement is from the Formal Conjectures Authors at
+9097e2f90e66d2f6244209cb1c07f7120d17ec53. The reduction includes contributions
+from the Left to Solve R1 and R1.H2 files as cited in the source.
+
+Upstream notice for the selected Left to Solve contributions follows.
+
+Left to Solve (https://lefttosolve.com)
+Copyright 2026 Guillaume Baud and the Left to Solve contributors.
+
+Licensing of this repository
+----------------------------
+- Source code of the site, the desk and the tools, and every Lean file in proofs/,
+  reductions/ and statements/: Apache License 2.0 (see LICENSE). Each Lean proof
+  remains credited to the GitHub account named in its header.
+- Problem texts and metadata in data/ and content/ that are taken from the OEIS,
+  MathOverflow or Mathematics Stack Exchange: Creative Commons Attribution-ShareAlike
+  4.0 International (CC BY-SA 4.0), the licence of those sources. Each problem keeps a
+  link to its source page.
+- Formal statements imported from google-deepmind/formal-conjectures: Apache License 2.0,
+  Copyright The Formal Conjectures Authors.
+- Problem descriptions from erdosproblems.com, the Open Problem Garden, arXiv papers and
+  other sources remain the property of their authors; this repository quotes them with a
+  link to the source.
+- Sponsor names and logos in public/sponsor-logos/ are trademarks of their owners and are
+  not covered by these licences.
+
+Earlier contributions
+---------------------
+Proofs and other files merged before 29 November 2026 were submitted without an explicit licence line. They are
+published here under the same terms as above; any author who disagrees can ask for their file to be removed by
+opening an issue.

@@ -1,0 +1,28 @@
+{
+  "environment": "Local Lean 4.34.1, verified precompiled dependency cache",
+  "revision": "10a58d1faf153da5052cbc9d4f36d77d69e34b32",
+  "axioms": {
+    "H1": [
+      "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "H2": [
+      "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "combined": [
+      "'RationalLogarithms.independent_triple' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'RationalLogarithms.independent_quadruple' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'RationalLogarithms.dependent_triple' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'ColossallyAbundantNumber.alaoglu_erdos_prime_powers_rational_conjecture' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]"
+    ]
+  },
+  "exit_codes": [
+    0,
+    0,
+    0
+  ],
+  "upstream": "0a7d702ba75db81ba09de7600adeefcd637588c1",
+  "providers": 680,
+  "applications": 57,
+  "imports": 42,
+  "lts": "The LTS linter rejects the upstream imports. These are separate local checks."
+}
